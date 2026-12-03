@@ -1,7 +1,7 @@
 {
- "bijgewerkt": "2026-12-02T07:00:00+01:00",
- "nieuw": 4,
- "opmerking": "Ochtendronde: 4 nieuw (Uber, Just Eat Takeaway, Corendon, Kaaiman), 1 opgeruimd (EY).",
+ "bijgewerkt": "2026-12-03T06:42:41+00:00",
+ "nieuw": 12,
+ "opmerking": "Ochtendronde 3 december: 12 nieuwe vacatures (o.a. reisspecialisten bij ExperienceTravel, drie Deloitte-consultancyrollen en JET Global Public Affairs & Campaigns); controle van doorlopende vacatures deze run niet gelukt.",
  "vacatures": [
   {
    "bron": "reiswerk.nl",
@@ -1127,6 +1127,34 @@
    "id": "def-sr-beleidsmedewerker-europese-defensiesamenwerking"
   },
   {
+   "bron": "werkenbijdeloitte.nl",
+   "contract": null,
+   "ervaringMin": 2,
+   "gecontroleerd": "2026-12-03",
+   "gevonden": "2026-12-03T06:42:01Z",
+   "opmerking": "Hybride werken. 2 tot 4 jaar consultancy-ervaring gevraagd plus WO-master. Geen salarisbedrag vermeld (vast salaris plus winstdeling). Let op: de Senior Consultant-variant van dit team staat al in de database; dit is een aparte vacature op Consultant-niveau. Geen sluitdatum, sollicitatieknop actief.",
+   "organisatie": "Deloitte (Future Organization, Technology & Transformation)",
+   "plaats": "Amsterdam",
+   "regio": "Amsterdam e.o.",
+   "salMax": null,
+   "salMin": null,
+   "samenvatting": "Consultant in het team Future Organization, gericht op operating model en organisatieontwerp, workforce-strategie en de adaptieve organisatie. Je bent verantwoordelijk voor projectdoelen, bereidt workshops voor en ondersteunt projectmanagement en voorstellen.",
+   "schaal": null,
+   "sector": "Consultancy",
+   "senioriteit": "Medior",
+   "sluitdatum": null,
+   "status": "doorlopend",
+   "themas": [
+    "Consultancy",
+    "Bestuursadvies"
+   ],
+   "titel": "Consultant Future Organization",
+   "uitgelicht": false,
+   "uren": "32 of 40 uur",
+   "url": "https://werkenbijdeloitte.nl/vacature/consultant-future-organization-ref3850g/",
+   "id": "deloitte-consultant-future-organization"
+  },
+  {
    "bron": "Magnet.me",
    "contract": null,
    "ervaringMin": 2,
@@ -1181,6 +1209,34 @@
    "uren": "32-40 uur",
    "url": "https://www.consultancy.nl/vacatures/251711/deloitte/junior-consultant-operations-strategy-industry-solutions-public-sector",
    "id": "deloitte-junior-consultant-operations-strategy-public-sector"
+  },
+  {
+   "bron": "werkenbijdeloitte.nl",
+   "contract": null,
+   "ervaringMin": 3,
+   "gecontroleerd": "2026-12-03",
+   "gevonden": "2026-12-03T06:42:01Z",
+   "opmerking": "Hybride werken met flexibele werktijden. Minimaal 3 jaar relevante ervaring, bij voorkeur in consultancy op defensie, veiligheid of weerbaarheid. Geen salarisbedrag vermeld (vast salaris plus winstdeling). Geen sluitdatum, sollicitatieknop actief.",
+   "organisatie": "Deloitte",
+   "plaats": "Amsterdam",
+   "regio": "Amsterdam e.o.",
+   "salMax": null,
+   "salMin": null,
+   "samenvatting": "Adviseren van opdrachtgevers in defensie en nationale veiligheid over weerbaarheid, crisismanagement en continuïteit. Je ontwerpt operationele modellen, scenario's en oefeningen, doet projectmanagement en coacht analisten. Gevraagd wordt een WO-master, onder meer bestuurskunde of internationale betrekkingen.",
+   "schaal": null,
+   "sector": "Consultancy",
+   "senioriteit": "Medior",
+   "sluitdatum": null,
+   "status": "doorlopend",
+   "themas": [
+    "Consultancy",
+    "Bestuursadvies"
+   ],
+   "titel": "(Senior) Consultant – Defensie en Nationale Veiligheid – Resilience, Crisis & Reputation",
+   "uitgelicht": false,
+   "uren": "32 of 40 uur",
+   "url": "https://werkenbijdeloitte.nl/vacature/senior-consultant-defensie-en-nationale-veiligheid-resilience,-crisis-and-reputation-ref4613v/",
+   "id": "deloitte-senior-consultant-defensie-nationale-veiligheid-resilience"
   },
   {
    "bron": "Magnet.me",
@@ -1324,6 +1380,34 @@
    "id": "deloitte-senior-consultant-people-strategy-transformation"
   },
   {
+   "bron": "werkenbijdeloitte.nl",
+   "contract": null,
+   "ervaringMin": 4,
+   "gecontroleerd": "2026-12-03",
+   "gevonden": "2026-12-03T06:42:01Z",
+   "opmerking": "Hybride werken. 4 à 5 jaar ervaring in portfolio-, programma- of projectmanagement gevraagd plus WO-master. Geen salarisbedrag vermeld (vast salaris plus winstdeling). Geen specifieke focus op de publieke sector. Geen sluitdatum, sollicitatieknop actief.",
+   "organisatie": "Deloitte (Major Programs, Technology & Transformation)",
+   "plaats": "Amsterdam",
+   "regio": "Amsterdam e.o.",
+   "salMax": null,
+   "salMin": null,
+   "samenvatting": "Je stuurt grote transformatieprogramma's bij klanten in de publieke sector, consumentenmarkt en financiële dienstverlening. Je beheert planningen, roadmaps en PMO-taken, faciliteert workshops en helpt strategie om te zetten in uitvoering.",
+   "schaal": null,
+   "sector": "Consultancy",
+   "senioriteit": "Senior",
+   "sluitdatum": null,
+   "status": "doorlopend",
+   "themas": [
+    "Consultancy",
+    "Bestuursadvies"
+   ],
+   "titel": "Senior Consultant Programma Management",
+   "uitgelicht": false,
+   "uren": "32 of 40 uur",
+   "url": "https://werkenbijdeloitte.nl/vacature/senior-consultant-programma-management-ref3995y/",
+   "id": "deloitte-senior-consultant-programma-management"
+  },
+  {
    "bron": "Magnet.me",
    "contract": null,
    "ervaringMin": 6,
@@ -1407,6 +1491,34 @@
    "uren": null,
    "url": "https://job-boards.greenhouse.io/dept/jobs/7564186",
    "id": "dept-influencer-marketing-manager"
+  },
+  {
+   "bron": "freehire.me",
+   "contract": null,
+   "ervaringMin": 5,
+   "gecontroleerd": "2026-12-03",
+   "gevonden": "2026-12-03T06:42:01Z",
+   "opmerking": "Geplaatst op 25-11-2026. Hybride: 2-3 kantoordagen per week, en 13 weken per jaar werken vanuit het buitenland. Minimaal 5 jaar bureau-ervaring in influencer marketing; vloeiend Nederlands vereist. Let op: DEPT is een bureau en geen merk zelf. Het is een andere functie dan de 'Influencer Marketing Manager (Dutch speaking)' die al in de database staat.",
+   "organisatie": "DEPT®",
+   "plaats": "Amsterdam (team Amsterdam/Rotterdam)",
+   "regio": "Amsterdam e.o.",
+   "salMax": null,
+   "salMin": null,
+   "samenvatting": "Je bent verantwoordelijk voor meerdere influencercampagnes voor merken die klant zijn van DEPT, van begin tot eind. Je bent het aanspreekpunt voor de klant, stemt af met andere DEPT-disciplines, bewaakt budget en scope en rapporteert over KPI's. Geen reizen vermeld; standplaats Amsterdam.",
+   "schaal": null,
+   "sector": "Campagne- of communicatiebureau",
+   "senioriteit": "Senior",
+   "sluitdatum": null,
+   "status": "doorlopend",
+   "themas": [
+    "Influencers & creators",
+    "Campagnes"
+   ],
+   "titel": "Senior Influencer Marketing Manager",
+   "uitgelicht": true,
+   "uren": null,
+   "url": "https://freehire.me/jobs/senior-influencer-marketing-manager-dept-23gmgrtb",
+   "id": "dept-senior-influencer-marketing-manager"
   },
   {
    "bron": "reiswerk.nl",
@@ -1545,6 +1657,60 @@
    "uren": "36-40",
    "url": "https://www.reiswerk.nl/vacatures/reisspecialist-afrika-den-bosch",
    "id": "experiencetravel-reisspecialist-afrika-laren"
+  },
+  {
+   "bron": "itgcompanies.nl",
+   "contract": "Tijdelijk contract met uitzicht op vast",
+   "ervaringMin": 5,
+   "gecontroleerd": "2026-12-03",
+   "gevonden": "2026-12-03T06:42:01Z",
+   "opmerking": "Doorlopende vacature (pagina bijgewerkt 27-11-2026). Salaris volgens cao Reisbranche functiegroep 6, geen bedrag genoemd; eerlijke indicatie ca. €2.900-3.900 bruto p/m (schatting), fors lager dan huidige rijksschaal. Eisen: min. 5 jaar reisbranche (maatwerkverkoop), hbo toerisme of gelijkwaardige ervaring, IATA/CRS (Amadeus) en rijbewijs B. Thuiswerken niet vermeld.",
+   "organisatie": "ExperienceTravel (ITG Companies)",
+   "plaats": "Laren (NH)",
+   "regio": "Amsterdam e.o.",
+   "salMax": null,
+   "salMin": null,
+   "samenvatting": "Ontwerpen en verkopen van exclusieve maatwerkreizen naar Latijns-Amerika voor vermogende Nederlandse reizigers, van adviesgesprek (ook bij klanten thuis) tot boeking en nazorg. Standplaats is de reisboutique in Laren; jaarlijks studiereizen naar de bestemming.",
+   "schaal": null,
+   "sector": "Reisorganisatie",
+   "senioriteit": "Senior",
+   "sluitdatum": null,
+   "status": "doorlopend",
+   "themas": [
+    "Reizen & buitenland"
+   ],
+   "titel": "Reisspecialist Latijns-Amerika",
+   "uitgelicht": true,
+   "uren": "32-40 uur (36-40 standaard, 32 bespreekbaar)",
+   "url": "https://www.itgcompanies.nl/vacatures/reisspecialist-latijns-amerika",
+   "id": "experiencetravel-reisspecialist-latijns-amerika-laren"
+  },
+  {
+   "bron": "itgcompanies.nl",
+   "contract": "Tijdelijk contract met uitzicht op vast",
+   "ervaringMin": 5,
+   "gecontroleerd": "2026-12-03",
+   "gevonden": "2026-12-03T06:42:01Z",
+   "opmerking": "Doorlopende vacature (pagina bijgewerkt 27-11-2026); los van de al bekende vacature Reisspecialist Afrika Laren, maar zelfde team/boutique. Salaris volgens ITG-loongebouw/cao Reisbranche functiegroep 6, geen bedrag; indicatie ca. €2.900-3.900 bruto p/m (schatting). Min. 5 jaar reisbranche, IATA/CRS, rijbewijs B. Thuiswerken niet vermeld.",
+   "organisatie": "ExperienceTravel (ITG Companies)",
+   "plaats": "Laren (NH)",
+   "regio": "Amsterdam e.o.",
+   "salMax": null,
+   "salMin": null,
+   "samenvatting": "Algemene senior reisspecialist in de reisboutique in Laren: exclusieve, volledig op maat gemaakte ExperienceTravel-reizen verkopen en uitwerken voor het topsegment, met klantgesprekken op kantoor en bij klanten thuis en presentaties op het hoofdkantoor. Studiereizen en personeelskorting op reizen.",
+   "schaal": null,
+   "sector": "Reisorganisatie",
+   "senioriteit": "Senior",
+   "sluitdatum": null,
+   "status": "doorlopend",
+   "themas": [
+    "Reizen & buitenland"
+   ],
+   "titel": "Senior Reisspecialist ExperienceTravel",
+   "uitgelicht": true,
+   "uren": "32-40 uur (36-40 standaard, 32 bespreekbaar)",
+   "url": "https://www.itgcompanies.nl/vacatures/reisspecialist-experiencetravel-laren",
+   "id": "experiencetravel-senior-reisspecialist-laren"
   },
   {
    "bron": "careers.ey.com",
@@ -1799,6 +1965,34 @@
    "id": "fin-projectleider-fatf-evaluatie"
   },
   {
+   "bron": "freehire.me (gevonden via flix.careers/amsterdam)",
+   "contract": null,
+   "ervaringMin": 3,
+   "gecontroleerd": "2026-12-03",
+   "gevonden": "2026-12-03T06:42:01Z",
+   "opmerking": "Geplaatst op 27-11-2026. Hybride, maar het bedrijf noemt zich 'office-first'. 3-5 jaar ervaring gevraagd; vloeiend Nederlands en Engels, Frans is een pluspunt. Salaris niet vermeld. Valt eigenlijk onder categorie E. De eigen pagina flix.careers/job/?jobid=8963879002 kon ik niet ophalen.",
+   "organisatie": "FlixBus (Flix)",
+   "plaats": "Amsterdam",
+   "regio": "Amsterdam e.o.",
+   "salMax": null,
+   "salMin": null,
+   "samenvatting": "Je beheert de bushaltes van FlixBus en de vergunningen daarvoor in de Benelux. Je onderhoudt de relaties met gemeenten en vervoersautoriteiten, regelt Nederlandse en Belgische vergunningen en stemt af met interne teams, onder meer in Berlijn. Er zit een duidelijke politiek-bestuurlijke stakeholdercomponent in; reizen binnen de Benelux ligt voor de hand, maar wordt niet expliciet genoemd.",
+   "schaal": null,
+   "sector": "Corporate",
+   "senioriteit": "Medior",
+   "sluitdatum": null,
+   "status": "doorlopend",
+   "themas": [
+    "Public affairs",
+    "Corporate affairs"
+   ],
+   "titel": "Stakeholder & Regulatory Manager (m/f/d)",
+   "uitgelicht": false,
+   "uren": "fulltime",
+   "url": "https://freehire.me/jobs/stakeholder-regulatory-manager-m-f-d-flixbus-b-v-gt5zptpj",
+   "id": "flixbus-stakeholder-regulatory-manager-benelux"
+  },
+  {
    "bron": "Rijksdienst Caribisch Nederland",
    "contract": "1 jaar, uitzicht op vast",
    "ervaringMin": 7,
@@ -1853,6 +2047,62 @@
    "uren": "32–40",
    "url": "https://www.jambo.nl/over-jambo/vacatures/maatwerkspecialist-afrika/",
    "id": "jambo-maatwerkspecialist-afrika"
+  },
+  {
+   "bron": "nl.jooble.org / careers.kuonitumlare.com",
+   "contract": null,
+   "ervaringMin": 3,
+   "gecontroleerd": "2026-12-03",
+   "gevonden": "2026-12-03T06:42:01Z",
+   "opmerking": "Hybride werken (flexible & hybrid working als voorwaarde genoemd). Geen sluitdatum, actieve sollicitatieknop; via Jooble ca. 3 weken geleden geplaatst. Salaris niet vermeld (wordt naar verwachting gevraagd); eerlijke indicatie ca. €2.800-3.600 bruto p/m (schatting). Eisen: min. 3 jaar B2C-verkoop in de reisbranche, kennis van Japan/Azië, Amadeus gewenst - Perry mist die reiservaring.",
+   "organisatie": "Japanspecialist (Kuoni Tumlare / JTB)",
+   "plaats": "Amsterdam",
+   "regio": "Amsterdam e.o.",
+   "salMax": null,
+   "salMin": null,
+   "samenvatting": "Reisspecialist Japan bij Japanspecialist: klanten adviseren en maatwerkreizen naar Japan samenstellen en verkopen (B2C), boekingen opvolgen, beurzen bemannen. Standplaats Amsterdam; gedeelde 24-uurs noodnummerdienst.",
+   "schaal": null,
+   "sector": "Reisorganisatie",
+   "senioriteit": "Medior",
+   "sluitdatum": null,
+   "status": "doorlopend",
+   "themas": [
+    "Reizen & buitenland"
+   ],
+   "titel": "Travel Consultant - Sales",
+   "uitgelicht": true,
+   "uren": null,
+   "url": "https://careers.kuonitumlare.com/o/travel-consultant-sales-4",
+   "id": "japanspecialist-travel-consultant-sales-amsterdam"
+  },
+  {
+   "bron": "freehire.me",
+   "contract": null,
+   "ervaringMin": null,
+   "gecontroleerd": "2026-12-03",
+   "gevonden": "2026-12-03T06:42:01Z",
+   "opmerking": "Geplaatst op 05-11-2026. Hybride: 3 dagen per week op kantoor in Amsterdam, 2 dagen thuis. Er wordt een 'substantial background' in public affairs gevraagd, zonder aantal jaren. Valt eigenlijk onder categorie E. Controleer of dit dezelfde functie is als 'Public Affairs Manager' van JET (magnet 1115140) die al in de database staat; magnet geeft dit een ander nummer (1109317) en een andere titel.",
+   "organisatie": "Just Eat Takeaway.com",
+   "plaats": "Amsterdam",
+   "regio": "Amsterdam e.o.",
+   "salMax": null,
+   "salMin": null,
+   "samenvatting": "Nieuwe functie in het Global Public Affairs Policy-team. Je vertaalt bedrijfsdata naar beleidsverhalen en campagnes richting EU-instellingen, overheden en stakeholders. Daarnaast ondersteun je lokale markten bij AI- en digitaal beleid en coördineer je het Public Affairs Centre of Excellence.",
+   "schaal": null,
+   "sector": "Corporate",
+   "senioriteit": "Medior",
+   "sluitdatum": null,
+   "status": "doorlopend",
+   "themas": [
+    "Public affairs",
+    "Campagnes",
+    "Internationaal"
+   ],
+   "titel": "Global Public Affairs & Campaigns Manager",
+   "uitgelicht": true,
+   "uren": null,
+   "url": "https://freehire.me/jobs/global-public-affairs-campaigns-manager-careers-justeattakeaway-com-ikv5obfd",
+   "id": "justeattakeaway-global-public-affairs-campaigns-manager"
   },
   {
    "bron": "magnet.me",
@@ -2216,6 +2466,33 @@
    "id": "nordic-travel-designer-zeereizen-haarlem"
   },
   {
+   "bron": "northboundtravel.nl",
+   "contract": null,
+   "ervaringMin": null,
+   "gecontroleerd": "2026-12-03",
+   "gevonden": "2026-12-03T06:42:01Z",
+   "opmerking": "Geen sluitdatum, solliciteren per mail (werken@northboundtravel.nl); vacaturepagina bijgewerkt 26-11-2026. Ondersteunende productrol op mbo+-niveau, geen productmanagersfunctie. Salaris 'marktconform, afhankelijk van ervaring', geen bedrag; eerlijke indicatie ca. €2.600-3.300 bruto p/m (schatting), duidelijk onder Perry's huidige niveau. Thuiswerkvergoeding en workation-mogelijkheid genoemd, dus hybride lijkt mogelijk.",
+   "organisatie": "Northbound Travel",
+   "plaats": "Naarden",
+   "regio": "Amsterdam e.o.",
+   "salMax": null,
+   "salMin": null,
+   "samenvatting": "Ondersteunt de productmanagers bij inkoop en beheer van reizen naar Noordwest-Europa en het Pure Noorden: reisschema's, calculaties, leverancierscontracten, reisteksten en capaciteitsbeheer, aanspreekpunt voor sales en leveranciers. Werkbezoeken aan de bestemmingen (Scandinavië e.d.) horen erbij; kantoor in Naarden.",
+   "schaal": null,
+   "sector": "Reisorganisatie",
+   "senioriteit": "Junior",
+   "sluitdatum": null,
+   "status": "doorlopend",
+   "themas": [
+    "Reizen & buitenland"
+   ],
+   "titel": "Product Coördinator (32-40 uur)",
+   "uitgelicht": true,
+   "uren": "32-40 uur",
+   "url": "https://www.northboundtravel.nl/vacatures/#productcoordinator",
+   "id": "northbound-product-coordinator-naarden"
+  },
+  {
    "bron": "reiswerk.nl",
    "contract": null,
    "ervaringMin": null,
@@ -2241,6 +2518,34 @@
    "uren": "36-40",
    "url": "https://www.reiswerk.nl/vacatures/reisspecialist-naarden-2",
    "id": "northbound-reisspecialist-pure-noorden"
+  },
+  {
+   "bron": "ontwerpwerk.nl",
+   "contract": null,
+   "ervaringMin": 5,
+   "gecontroleerd": "2026-12-03",
+   "gevonden": "2026-12-03T06:42:01Z",
+   "opmerking": "Hybride (kantoor in het centrum van Den Haag plus thuiswerken). Minimaal 5 jaar ervaring en een hbo/wo-opleiding communicatie. Salaris alleen omschreven als 'goed salaris'. Geen sluitdatum en geen plaatsingsdatum vermeld; solliciteren per e-mail. Gevonden via een zoekopdracht, niet op marketingreport.",
+   "organisatie": "Ontwerpwerk (strategie-, campagne- en ontwerpbureau)",
+   "plaats": "Den Haag",
+   "regio": "Den Haag e.o.",
+   "salMax": null,
+   "salMin": null,
+   "samenvatting": "Haags bureau dat vooral voor publieke opdrachtgevers werkt (Rijksoverheid, provincie Zuid-Holland, Algemene Rekenkamer, gemeenten, onderwijs en zorg). Je bedenkt communicatiestrategieën en campagnes, adviseert over doelgroepen en boodschappen en werkt samen met collega's van strategie, digital en design. Ervaring in de publieke sector is een pluspunt.",
+   "schaal": null,
+   "sector": "Campagne- of communicatiebureau",
+   "senioriteit": "Medior",
+   "sluitdatum": null,
+   "status": "doorlopend",
+   "themas": [
+    "Campagnes",
+    "Communicatie"
+   ],
+   "titel": "Communicatiestrateeg",
+   "uitgelicht": false,
+   "uren": "32-40 uur",
+   "url": "https://www.ontwerpwerk.nl/vacature-communicatiestrateeg",
+   "id": "ontwerpwerk-communicatiestrateeg"
   },
   {
    "bron": "Magnet.me",
@@ -2270,6 +2575,34 @@
    "uren": "Fulltime",
    "url": "https://magnet.me/en/opportunity/1108760/global-media-relations-spokesperson",
    "id": "philips-global-media-relations-spokesperson"
+  },
+  {
+   "bron": "randstad.com",
+   "contract": null,
+   "ervaringMin": 2,
+   "gecontroleerd": "2026-12-03",
+   "gevonden": "2026-12-03T06:42:01Z",
+   "opmerking": "Hybride. 2 tot 5 jaar ervaring gevraagd. Geen salarisbedrag vermeld (basissalaris plus variabele beloning). Vooral media en PR; politieke component beperkt (samenwerking met Public Affairs). Geen sluitdatum.",
+   "organisatie": "Randstad (Global, Corporate Affairs)",
+   "plaats": "Diemen",
+   "regio": "Amsterdam e.o.",
+   "salMax": null,
+   "salMin": null,
+   "samenvatting": "Externe communicatie binnen Corporate Affairs van het wereldwijde Randstad-hoofdkantoor. Je onderhoudt contact met journalisten en handelt persvragen af, schrijft persberichten, reactieve statements en thought leadership-rapporten, en werkt samen met Legal, Marketing en Public Affairs, onder meer bij issues management.",
+   "schaal": null,
+   "sector": "Corporate",
+   "senioriteit": "Medior",
+   "sluitdatum": null,
+   "status": "doorlopend",
+   "themas": [
+    "Corporate affairs",
+    "Communicatie"
+   ],
+   "titel": "Principal Specialist, External Communications",
+   "uitgelicht": false,
+   "uren": "fulltime",
+   "url": "https://www.randstad.com/jobs/careers-at-randstad/principal-specialist-external-communications_diemen_47482291/",
+   "id": "randstad-principal-specialist-external-communications"
   },
   {
    "bron": "Rijksdienst Caribisch Nederland",
