@@ -1,7 +1,7 @@
 {
-  "bijgewerkt": "2026-12-07T06:43:45+00:00",
-  "nieuw": 1,
-  "opmerking": "1 nieuwe vacature (Account Director bij Combo, Amsterdam); 2 verlopen Caribisch Nederland-vacatures verwijderd.",
+  "bijgewerkt": "2026-12-08T06:39:36+00:00",
+  "nieuw": 2,
+  "opmerking": "Twee nieuwe managementfuncties bij SAMY/team5pm (Amsterdam); Projectadviseur Ukraine Partnership Facility (RVO) verwijderd na sluitdatum.",
   "vacatures": [
     {
       "bron": "Combo (Homerun)",
@@ -231,6 +231,63 @@
       "uren": "fulltime",
       "url": "https://jobs.smartrecruiters.com/PublicisGroupe/743999987967003",
       "id": "publicis-senior-influencer-marketing-manager-global"
+    },
+    {
+      "bron": "netinfluencer.com (spiegel van samy1.recruitee.com)",
+      "contract": null,
+      "ervaringMin": 7,
+      "gecontroleerd": "2026-12-08",
+      "gevonden": "2026-12-08T09:30:00+01:00",
+      "opmerking": "Vraagt ca. 7 jaar bureau-ervaring, waarvan enkele jaren in een senior/key-rol; vloeiend Nederlands en Engels. Hybride met flexibel rooster. Geplaatst 27 nov 2026; originele pagina (samy1.recruitee.com/o/account-director-6) kon niet direct worden geopend.",
+      "organisatie": "SAMY (social- en influencerbureau, o.a. team5pm)",
+      "plaats": "Amsterdam",
+      "regio": "Amsterdam e.o.",
+      "salMax": null,
+      "salMin": null,
+      "samenvatting": "Eindverantwoordelijk voor klantrelaties, klanttevredenheid en commercieel resultaat over meerdere grote accounts bij SAMY in Amsterdam, inclusief mentoren en coachen van (junior) accountmanagers. SAMY werkt in 55 markten; je mag tot drie weken per jaar vanuit een ander SAMY-kantoor wereldwijd werken. Standplaats Amsterdam; zakelijke reizen niet vermeld.",
+      "schaal": null,
+      "sector": "Influencerbureau",
+      "senioriteit": "Director",
+      "sluitdatum": null,
+      "status": "doorlopend",
+      "themas": [
+        "Influencers & creators",
+        "Management"
+      ],
+      "titel": "Account Director",
+      "uitgelicht": true,
+      "uren": null,
+      "url": "https://www.netinfluencer.com/jobs/account-director-at-samy-iberia-amsterdam/",
+      "id": "samy-account-director-amsterdam"
+    },
+    {
+      "bron": "netinfluencer.com (spiegel van jobs.team5pm.com / samy1.recruitee.com)",
+      "contract": null,
+      "ervaringMin": 5,
+      "gecontroleerd": "2026-12-08",
+      "gevonden": "2026-12-08T09:30:00+01:00",
+      "opmerking": "Vraagt min. 5 jaar relevante ervaring, waarvan min. 2 jaar in een commerciële leidinggevende rol. Thuiswerken/hybride niet vermeld. Geplaatst ca. 19 nov / opnieuw 2 dec 2026; originele pagina (jobs.team5pm.com/o/business-director) kon niet direct worden geopend, spiegel van 7 dec toont hem nog als actief.",
+      "organisatie": "team5pm / SAMY (social- en influencerbureau)",
+      "plaats": "Amsterdam",
+      "regio": "Amsterdam e.o.",
+      "salMax": null,
+      "salMin": null,
+      "samenvatting": "Commercieel eindverantwoordelijke voor een multidisciplinair klantteam bij team5pm (onderdeel van SAMY): je stuurt accountmanagers en creatives aan, bent eigenaar van omzetdoelen, forecasts en marges van een klantportfolio en coacht het team. Klanten o.a. Prime Video, GAMMA, bol en KPN; het bureau heeft kantoren in Amsterdam, Stockholm, Kaapstad en Warschau. Standplaats Amsterdam; reizen niet vermeld.",
+      "schaal": null,
+      "sector": "Influencerbureau",
+      "senioriteit": "Director",
+      "sluitdatum": null,
+      "status": "doorlopend",
+      "themas": [
+        "Influencers & creators",
+        "Management",
+        "Internationaal"
+      ],
+      "titel": "Business Director",
+      "uitgelicht": true,
+      "uren": null,
+      "url": "https://www.netinfluencer.com/jobs/business-director-at-team5pm-the-youtube-agency/",
+      "id": "team5pm-business-director"
     }
   ]
 }
