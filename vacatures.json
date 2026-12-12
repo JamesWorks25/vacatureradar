@@ -1,7 +1,7 @@
 {
- "bijgewerkt": "2026-12-12T06:33:40+00:00",
- "nieuw": 1,
- "opmerking": "Eén nieuwe vacature: Defensie zoekt een beleidsmedewerker voor het projectteam NL EU-voorzitterschap.",
+ "bijgewerkt": "2026-12-12T10:36:04+00:00",
+ "nieuw": 2,
+ "opmerking": "Twee nieuwe Defensie-vacatures rond het NL EU-voorzitterschap: coördinator en beleidsmedewerker, met directe links naar werkenbijdefensie.nl.",
  "vacatures": [
   {
    "bron": "Combo (Homerun)",
@@ -117,7 +117,7 @@
    "id": "def-beleidsmedewerker-nationaal-koninkrijksaangelegenheden-dia"
   },
   {
-   "bron": "Glassdoor (spiegel van werkenvoornederland.nl)",
+   "bron": "werkenbijdefensie.nl",
    "contract": "Tijdelijk, 1 jaar",
    "ervaringMin": null,
    "gecontroleerd": "2026-12-12",
@@ -142,8 +142,37 @@
    "titel": "Beleidsmedewerker projectteam Defensie NL EU-voorzitterschap (572654)",
    "uitgelicht": true,
    "uren": "38",
-   "url": "https://www.glassdoor.nl/job-listing/beleidsmedewerker-projectteam-defensie-nl-eu-voorzitterschap-572654-ministerie-van-defensie-JV_IC3049115_KO0,67_KE68,91.htm?jl=1010350736668",
+   "url": "https://werkenbijdefensie.nl/vacatures/niet-militaire-vacatures/beleidsmedewerker-projectteam-defensie-nl-eu-voorzitterschap-572654-e84948",
    "id": "def-beleidsmedewerker-projectteam-eu-voorzitterschap"
+  },
+  {
+   "bron": "werkenbijdefensie.nl (doorgegeven door Perry)",
+   "contract": null,
+   "ervaringMin": null,
+   "gecontroleerd": "2026-12-12",
+   "gevonden": "2026-12-12T10:30:00Z",
+   "opmerking": "Staat op werkenbijdefensie.nl bij de burgervacatures van de Bestuursstaf (WO). De vacaturetekst (schaal, salaris, sluitdatum, thuiswerken) laadt alleen in de browser en was niet automatisch uit te lezen: controleer die gegevens zelf op de pagina.",
+   "organisatie": "Ministerie van Defensie (Bestuursstaf, projectorganisatie NL EU-voorzitterschap 2029)",
+   "plaats": "Den Haag",
+   "regio": "Den Haag e.o.",
+   "salMax": null,
+   "salMin": null,
+   "samenvatting": "Coördinerende functie in het projectteam dat het Defensie-deel van het Nederlandse EU-Raadsvoorzitterschap (tweede helft 2029) voorbereidt; de senior tegenhanger van de beleidsmedewerker in hetzelfde team (572654). Standplaats Den Haag; reizen niet vermeld.",
+   "schaal": null,
+   "sector": "Rijksoverheid",
+   "senioriteit": "Lead of manager",
+   "sluitdatum": null,
+   "status": "doorlopend",
+   "themas": [
+    "Internationaal",
+    "Management",
+    "Bestuursadvies"
+   ],
+   "titel": "Coördinator projectteam Defensie NL EU-voorzitterschap (568978)",
+   "uitgelicht": true,
+   "uren": null,
+   "url": "https://werkenbijdefensie.nl/vacatures/niet-militaire-vacatures/coordinator-projectteam-defensie-nl-eu-voorzitterschap-568978-e84946",
+   "id": "def-coordinator-projectteam-eu-voorzitterschap"
   },
   {
    "bron": "freehire.me (spiegel van werkenvoornederland.nl)",
