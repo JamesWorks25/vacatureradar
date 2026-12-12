@@ -1,7 +1,7 @@
 {
- "bijgewerkt": "2026-12-11T07:40:12+01:00",
- "nieuw": 0,
- "opmerking": "Geen nieuwe passende vacatures vandaag; één verlopen vacature verwijderd.",
+ "bijgewerkt": "2026-12-12T06:33:40+00:00",
+ "nieuw": 1,
+ "opmerking": "Eén nieuwe vacature: Defensie zoekt een beleidsmedewerker voor het projectteam NL EU-voorzitterschap.",
  "vacatures": [
   {
    "bron": "Combo (Homerun)",
@@ -117,6 +117,35 @@
    "id": "def-beleidsmedewerker-nationaal-koninkrijksaangelegenheden-dia"
   },
   {
+   "bron": "Glassdoor (spiegel van werkenvoornederland.nl)",
+   "contract": "Tijdelijk, 1 jaar",
+   "ervaringMin": null,
+   "gecontroleerd": "2026-12-12",
+   "gevonden": "2026-12-12T08:30:00Z",
+   "opmerking": "Burgerschaal 11, tijdelijk voor 1 jaar. Ervaring in een beleidsomgeving (Defensie of internationaal), EU-kennis en politiek-bestuurlijke sensitiviteit gevraagd; werken buiten kantoortijden rond het voorzitterschap. Thuiswerken niet vermeld. Veiligheidsonderzoek. Vacaturenummer 572654 (zelfde nummer als de eerdere functie Missies & Operaties DIA). Sluitdatum niet vermeld; de pagina op werkenvoornederland.nl was niet te openen.",
+   "organisatie": "Ministerie van Defensie (DG Beleid, projectorganisatie NL EU-voorzitterschap 2029)",
+   "plaats": "Den Haag",
+   "regio": "Den Haag e.o.",
+   "salMax": 7114,
+   "salMin": 5184,
+   "samenvatting": "Je helpt het Defensie-deel van het Nederlandse EU-Raadsvoorzitterschap (tweede helft 2029) voorbereiden in het cluster coördinatie, inhoud en strategie van DG Beleid. Je schrijft het inhoudelijke en procesplan, adviseert de top over prioriteiten, coördineert met andere ministeries en EU-instellingen en bereidt Kamerbrieven en debatten voor. Standplaats Den Haag; reizen niet vermeld (contact met EU-instellingen ligt voor de hand).",
+   "schaal": 11,
+   "sector": "Rijksoverheid",
+   "senioriteit": "Medior",
+   "sluitdatum": null,
+   "status": "doorlopend",
+   "themas": [
+    "Internationaal",
+    "Bestuursadvies",
+    "Parlementair"
+   ],
+   "titel": "Beleidsmedewerker projectteam Defensie NL EU-voorzitterschap (572654)",
+   "uitgelicht": true,
+   "uren": "38",
+   "url": "https://www.glassdoor.nl/job-listing/beleidsmedewerker-projectteam-defensie-nl-eu-voorzitterschap-572654-ministerie-van-defensie-JV_IC3049115_KO0,67_KE68,91.htm?jl=1010350736668",
+   "id": "def-beleidsmedewerker-projectteam-eu-voorzitterschap"
+  },
+  {
    "bron": "freehire.me (spiegel van werkenvoornederland.nl)",
    "contract": "Tijdelijk 2 jaar, met zicht op vaste aanstelling",
    "ervaringMin": 3,
@@ -148,7 +177,7 @@
    "bron": "freehire.me (Werken voor Nederland, vacaturenummer 84157)",
    "contract": "Tijdelijk 2 jaar, met zicht op vaste aanstelling",
    "ervaringMin": null,
-   "gecontroleerd": "2026-12-09",
+   "gecontroleerd": "2026-12-12",
    "gevonden": "2026-12-05T10:30:00Z",
    "opmerking": "Burgerschaal IBBAD 12, geplaatst 28 november 2026, geen sluitdatum. Vraagt wo-niveau, enige ervaring met stafprocessen en ruime kennis van bijvoorbeeld wapenbeheersing, missies en operaties, strategische analyse of internationale militaire samenwerking. Thuiswerken niet vermeld (wel flexibele werktijden).",
    "organisatie": "Ministerie van Defensie (Defensiestaf, Directie Militaire Strategie)",
@@ -234,7 +263,7 @@
    "bron": "meute.nl",
    "contract": null,
    "ervaringMin": null,
-   "gecontroleerd": "2026-12-10",
+   "gecontroleerd": "2026-12-12",
    "gevonden": "2026-11-17T14:30:00Z",
    "opmerking": "De vacature staat op de homepage van Meute (onderaan, 'Wij zoeken een medior campagnestrateeg'); de volledige tekst opent via de knop 'Join the meute!'. Er staat ook een senior campagnestrateeg open.",
    "organisatie": "Meute (campagnebureau)",
@@ -263,7 +292,7 @@
    "bron": "meute.nl",
    "contract": null,
    "ervaringMin": null,
-   "gecontroleerd": "2026-12-10",
+   "gecontroleerd": "2026-12-12",
    "gevonden": "2026-11-17T15:23:20Z",
    "opmerking": "Staat op de homepage onder 'Join the meute' naast de medior-vacature; de knop bevat geen vacaturetekst, dus vraag details op via info@meute.nl.",
    "organisatie": "Meute (campagnebureau)",
