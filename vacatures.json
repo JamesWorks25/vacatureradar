@@ -1,7 +1,7 @@
 {
- "bijgewerkt": "2027-01-01T06:21:02+00:00",
+ "bijgewerkt": "2027-01-02T06:19:18+00:00",
  "nieuw": 0,
- "opmerking": "Geen nieuwe vacatures gevonden; alle lopende vacatures zijn opnieuw gecontroleerd.",
+ "opmerking": "Geen nieuwe vacatures; Meute Medior campagnestrateeg verwijderd (niet meer online).",
  "vacatures": [
   {
    "bron": "werkenvoornederland.nl",
@@ -66,7 +66,7 @@
    "bron": "freehire.me (Rijksoverheid/werkenvoornederland)",
    "contract": "Tijdelijk 2 jaar, met zicht op vast",
    "ervaringMin": null,
-   "gecontroleerd": "2026-12-18",
+   "gecontroleerd": "2027-01-02",
    "gevonden": "2026-12-01T06:25:57Z",
    "opmerking": "Thuiswerken niet genoemd (alleen flexibele werktijden). Geplaatst 21-11-2026. Veiligheidsonderzoek vereist. Directe werkenvoornederland-pagina was niet bereikbaar; link via freehire.",
    "organisatie": "Ministerie van Defensie – DG Beleid, Directie Internationale Aangelegenheden (DIA)",
@@ -349,35 +349,6 @@
    "uren": "32-36",
    "url": "https://www.werkenvoornederland.nl/vacatures/beleidsmedewerker-buitenlandse-financiele-betrekkingen-exportkredietverzekering-FIN-2026-9210",
    "id": "fin-beleidsmedewerker-bfb-exportkredietverzekering"
-  },
-  {
-   "bron": "meute.nl",
-   "contract": null,
-   "ervaringMin": null,
-   "gecontroleerd": "2027-01-01",
-   "gevonden": "2026-11-17T14:30:00Z",
-   "opmerking": "De vacature staat op de homepage van Meute (onderaan, 'Wij zoeken een medior campagnestrateeg'); de volledige tekst opent via de knop 'Join the meute!'. Er staat ook een senior campagnestrateeg open.",
-   "organisatie": "Meute (campagnebureau)",
-   "plaats": "Amsterdam (Brouwersgracht)",
-   "regio": "Amsterdam e.o.",
-   "salMax": null,
-   "salMin": null,
-   "samenvatting": "Meute is een Amsterdams campagnebureau dat uit de wereld van politieke campagnes komt en maatschappelijke campagnes maakt op basis van gedragswetenschap, onderzoek en framing. Als medior campagnestrateeg bedenk en begeleid je campagnes voor opdrachtgevers als de SVB, NOC*NSF, Natuurmonumenten en Booking.com. Er is ook een team in Brussel voor EU-campagnes.",
-   "schaal": null,
-   "sector": "Campagne- of communicatiebureau",
-   "senioriteit": "Medior",
-   "sluitdatum": null,
-   "status": "doorlopend",
-   "themas": [
-    "Campagnes",
-    "Communicatie",
-    "Public affairs"
-   ],
-   "titel": "Medior campagnestrateeg",
-   "uitgelicht": false,
-   "uren": null,
-   "url": "https://www.meute.nl/",
-   "id": "meute-medior-campagnestrateeg"
   },
   {
    "bron": "meute.nl",
